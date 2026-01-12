@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer theme {
+  :root {
+    --color-primary: #2563EB;
+    --color-secondary: #1E3A8A;
+  }
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #111827;
+  background-color: #ffffff;
+}
