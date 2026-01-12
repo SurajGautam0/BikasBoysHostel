@@ -3,13 +3,13 @@ import { ChevronRight, Star, ShieldCheck } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 import roomImg from '../assets/hostel-room.png';
-import kitchenImg from '../assets/hostel-kitchen.png';
-import toiletImg from '../assets/hostel-toilet.png';
+import kitchenImg from '../assets/kitchen.jpeg';
+import bathroomImg from '../assets/bathroom.jpeg';
 
 const images = [
     roomImg,
     kitchenImg,
-    toiletImg
+    bathroomImg
 ];
 
 const Hero = ({ onOpenBooking }) => {

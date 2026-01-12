@@ -1,7 +1,7 @@
 import React from 'react';
 import roomImg from '../assets/hostel-room.png';
-import kitchenImg from '../assets/hostel-kitchen.png';
-import toiletImg from '../assets/hostel-toilet.png';
+import kitchenImg from '../assets/kitchen.jpeg';
+import bathroomImg from '../assets/bathroom.jpeg';
 
 const Gallery = () => {
     const images = [
@@ -18,7 +18,7 @@ const Gallery = () => {
             description: 'Fully equipped communal kitchen for healthy meal preparation.'
         },
         {
-            src: toiletImg,
+            src: bathroomImg,
             alt: 'Clean Facilities',
             title: 'Sanitary Washrooms',
             description: 'Spotless modern bathroom facilities with 24/7 water supply.'
